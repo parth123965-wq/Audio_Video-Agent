@@ -1,0 +1,76 @@
+# =========================
+# Streamlit UI
+# =========================
+streamlit
+
+# =========================
+# LLM
+# =========================
+tiktoken
+
+# =========================
+# LangChain Ecosystem
+# =========================
+langchain
+langchain-community
+langchain-core
+langchain-mistralai
+langchain-huggingface
+
+# =========================
+# Vector Database
+# =========================
+chromadb
+
+# =========================
+# Embeddings & Transformers
+# =========================
+sentence-transformers
+transformers
+torch
+accelerate
+
+# =========================
+# Audio / Video Processing
+# =========================
+ffmpeg-python
+moviepy
+pydub
+yt-dlp
+
+# =========================
+# Speech-to-Text (Local Whisper)
+# =========================
+openai-whisper
+
+# =========================
+# Translation (Hindi ↔ English)
+# =========================
+deep-translator
+
+# =========================
+# File Parsing
+# =========================
+pypdf
+python-docx
+
+# =========================
+# Environment & Config
+# =========================
+python-dotenv
+pydantic
+pydantic-settings
+
+# =========================
+# HTTP / Async
+# =========================
+httpx
+aiofiles
+requests
+
+# =========================
+# Utilities
+# =========================
+numpy
+pandas
+tqdm
